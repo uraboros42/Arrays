@@ -1,0 +1,15 @@
+/workspaces/Arrays/Arrays/bin/Debug/net10.0/Arrays
+/workspaces/Arrays/Arrays/bin/Debug/net10.0/Arrays.deps.json
+/workspaces/Arrays/Arrays/bin/Debug/net10.0/Arrays.runtimeconfig.json
+/workspaces/Arrays/Arrays/bin/Debug/net10.0/Arrays.dll
+/workspaces/Arrays/Arrays/bin/Debug/net10.0/Arrays.pdb
+/workspaces/Arrays/Arrays/obj/Debug/net10.0/Arrays.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Arrays/Arrays/obj/Debug/net10.0/Arrays.AssemblyInfoInputs.cache
+/workspaces/Arrays/Arrays/obj/Debug/net10.0/Arrays.AssemblyInfo.cs
+/workspaces/Arrays/Arrays/obj/Debug/net10.0/Arrays.csproj.CoreCompileInputs.cache
+/workspaces/Arrays/Arrays/obj/Debug/net10.0/Arrays.sourcelink.json
+/workspaces/Arrays/Arrays/obj/Debug/net10.0/Arrays.dll
+/workspaces/Arrays/Arrays/obj/Debug/net10.0/refint/Arrays.dll
+/workspaces/Arrays/Arrays/obj/Debug/net10.0/Arrays.pdb
+/workspaces/Arrays/Arrays/obj/Debug/net10.0/Arrays.genruntimeconfig.cache
+/workspaces/Arrays/Arrays/obj/Debug/net10.0/ref/Arrays.dll
